@@ -1,0 +1,22 @@
+{
+  "cdn_url": null,
+  "directly_verified": false,
+  "evidence": "https://github.com/bambulab/BambuStudio/tree/v02.09.02.65",
+  "first_observed_at": "2026-12-07T13:21:00Z",
+  "pack_version": "02.09.00.89",
+  "provenance": "reconstructed-git",
+  "provenance_chain": [
+    "reconstructed-git"
+  ],
+  "source_bbl_json_blob": "f151e7cf3036d12acfc5fe3dbe1178ed75ebdb2c",
+  "source_commit": "7aff212e8ab491fb29065973e65de5e5fe0918b8",
+  "source_commit_time": "2026-12-07T20:48:46+08:00",
+  "source_path": "sources/git/02.09.00.89-7aff212e8ab4",
+  "source_release_time": "2026-12-07T20:51:05+08:00",
+  "source_revision": "v02.09.02.65",
+  "source_tree": "8a93b9f699e0ec1ae53b2ad16d65ed4a27221744",
+  "uncertainty": [
+    "Public Git content is not proof that an OTA archive was published.",
+    "A live OTA archive may differ from this tree despite sharing the BBL.json version."
+  ]
+}
